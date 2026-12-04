@@ -42,6 +42,8 @@ I am an IEEE Senior Member and serve on the [Visual Signal Processing and Commun
 
 
 
+<span class='anchor' id='-news'></span>
+
 # 🔥 News <a href="{{ '/news/' | relative_url }}" target="_self" style="text-decoration: underline; margin-left: 10px; font-weight: bold; background-color: #eee; padding: 0 4px; border-radius: 3px; color: #337ab7; font-size: 1.0em;">more news</a>
 
 <ul style="list-style-type: disc; margin-left: 20px; line-height: 1.8;">
