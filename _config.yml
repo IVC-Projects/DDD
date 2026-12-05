@@ -23,9 +23,9 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author: 
   name               : "Dandan Ding" 
   avatar             : "/images/dandanding.png" 
-  bio                : "Professor at Hangzhou Normal University" 
+  bio                : "Professor<br>Hangzhou Normal University"
   location           : "Hangzhou, China"
-  employer           : "Hangzhou Normal University"
+  employer           :
   pubmed             : 
   googlescholar      : "https://scholar.google.com/citations?hl=zh-CN&user=pGImcC8AAAAJ"
   email              : "DandanDing@hznu.edu.cn"
