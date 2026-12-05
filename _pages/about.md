@@ -47,7 +47,7 @@ I am an IEEE Senior Member and serve on the [Visual Signal Processing and Commun
 # 🔥 News <a href="{{ '/news/' | relative_url }}" target="_self" style="text-decoration: underline; margin-left: 10px; font-weight: bold; background-color: #eee; padding: 0 4px; border-radius: 3px; color: #337ab7; font-size: 1.0em;">more news</a>
 
 <ul style="list-style-type: disc; margin-left: 20px; line-height: 1.8;">
-  <li><strong>2026.12</strong>: &nbsp;📢 Appointed as an <strong>Associate Editor</strong> of <strong>IEEE Transactions on Multimedia (TMM)</strong> for a two-year term starting December 1, 2026.</li>
+  <li><strong>2026.12</strong>: &nbsp;📢 Appointed as an <strong>Associate Editor</strong> of <strong>TMM</strong> for a two-year term starting December 1, 2026.</li>
   <li><strong>2026.11</strong>: &nbsp;📄 <a href="https://openreview.net/forum?id=PtTQa5xo9Q"><strong>iCATS</strong></a> (fast video generation) will appear at <strong>NeurIPS 2026</strong>.</li>
    <li><strong>2026.11</strong>: &nbsp;📢 Serving as <strong>Area Chair</strong> for <strong>IEEE ICASSP 2027</strong>.</li>
   <li><strong>2026.09</strong>: &nbsp;🤝 Co-organized the <a href="https://www.ieeecfm.org/"><strong>Fourth IEEE Workshop on Coding for Machines (CfM)</strong></a>, a satellite workshop at <strong>IEEE ICIP 2026</strong>.</li>
