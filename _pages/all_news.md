@@ -24,7 +24,7 @@ author_profile: true
   <li><strong>2024.12</strong>: &nbsp;📢 Serving as <strong>Area Chair</strong> for <strong>MMSP 2025</strong>.</li>
   <li><strong>2024.06</strong>: &nbsp;🏆 Paper "ELIM" nominated as <strong>Best Paper Award Finalist</strong> at <strong>IEEE PCS 2024</strong>.</li>
   <li><strong>2023.10</strong>: &nbsp;📄 Two papers on G-PCC++ and YOGA accepted by <strong>ACM MM 2023</strong>.</li>
-  <li><strong>2020.12</strong>: &nbsp;🏫 Promoted to <strong>Professor</strong> and lead the <strong>IVC Lab</strong> at Hangzhou Normal University.</li>
+  <li><strong>2020.12</strong>: &nbsp;🏫 Promoted to <strong>Associate Professor</strong> at Hangzhou Normal University.</li>
 </ul>
 
 <br>

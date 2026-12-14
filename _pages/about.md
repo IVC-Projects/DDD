@@ -65,7 +65,7 @@ I am an IEEE Senior Member and serve on the [Visual Signal Processing and Commun
     <li><strong>2024.12</strong>: &nbsp;📢 Serving as <strong>Area Chair</strong> for <strong>MMSP 2025</strong>.</li>
     <li><strong>2024.06</strong>: &nbsp;🏆 Paper "ELIM" nominated as **Best Paper Award Finalist</strong> at <strong>IEEE PCS 2024</strong>.</li>
     <li><strong>2023.10</strong>: &nbsp;📄 Two papers on G-PCC++ and YOGA accepted by <strong>ACM MM 2023</strong>.</li>
-    <li><strong>2020.12</strong>: &nbsp;🏫 Promoted to <strong>Professor</strong> and lead the <strong>IVC Lab</strong> at Hangzhou Normal University.</li>
+    <li><strong>2020.12</strong>: &nbsp;🏫 Promoted to <strong>Associate Professor</strong> at Hangzhou Normal University.</li>
   </div>
 </ul>
 
@@ -238,8 +238,10 @@ Jiahao Zhu, Kang You, **Dandan Ding***, Zhan Ma
 
 # 💻 Professional Experience
 
-- *2020.12 - Present*, **Professor**, Hangzhou Normal University. Lead IVC lab.
+- *2026.01 - Present*, **Professor**, Hangzhou Normal University.
 
-- *2015.12 - 2020.11*, **Assistant Professor**, Hangzhou Normal University.
+- *2020.12 - 2025.12*, **Associate Professor**, Hangzhou Normal University.
+
+- *2015.12 - 2020.11*, **Lecturer**, Hangzhou Normal University.
 
 - *2013.07 - 2015.11*, **Assistant Professor**, Zhejiang University.
