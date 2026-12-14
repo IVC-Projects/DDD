@@ -6,11 +6,21 @@
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="/" target="_self">Homepage</a></li>
           {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}"{% if link.title == 'News' %} target="_self"{% endif %}>{{ link.title }}</a></li>
+            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}" target="_self">{{ link.title }}</a></li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden"></ul>
       </nav>
+      {% if page.url == '/' or page.url == '/news/' %}
+      <button type="button" id="switch-language" lang="zh-CN">中文</button>
+      <style>
+        .masthead__menu { display:flex; align-items:center; gap:.7rem; }
+        #site-nav { min-width:0; overflow-x:auto; scrollbar-width:none; }
+        #switch-language { margin-left:auto; flex:none; background:transparent; font:inherit; color:#337ab7; border:0; padding:.35em .4em; cursor:pointer; white-space:nowrap; }
+        #switch-language:hover { text-decoration:underline; }
+      </style>
+      <script defer src="{{ '/assets/js/homepage-language.js' | relative_url }}"></script>
+      {% endif %}
     </div>
   </div>
 </div>
