@@ -8,7 +8,7 @@
           {% for link in site.data.navigation.main %}
             <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}" target="_self">{{ link.title }}</a></li>
           {% endfor %}
-          <li class="masthead__menu-item dd-students-link"><a href="/students/" target="_self"><span class="dd-en" lang="en">Students</span><span class="dd-zh" lang="zh-CN">毕业生去向</span></a></li>
+          <li class="masthead__menu-item dd-students-link"><a href="/students/" target="_self"><span class="dd-en" lang="en">Students</span><span class="dd-zh" lang="zh-CN">学生</span></a></li>
         </ul>
 
       </nav>
@@ -38,7 +38,7 @@ html:not([lang="zh-CN"]) .dd-zh,html[lang="zh-CN"] .dd-en{display:none!important
       {% if page.url == '/' or page.url == '/news/' or page.url == '/students/' %}
       <button type="button" id="switch-language" lang="zh-CN">中文</button>
 
-      <script defer src="{{ '/assets/js/homepage-language.js' | relative_url }}?v=nav2"></script>
+      <script defer src="{{ '/assets/js/homepage-language.js' | relative_url }}?v=nav3"></script>
       {% endif %}
     </div>
   </div>
