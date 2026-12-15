@@ -3,42 +3,42 @@
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         <!-- <button><div class="navicon"></div></button> -->
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="/{% unless page.url == '/' %}?nav=students-v1{% endunless %}" target="_self">Homepage</a></li>
+        <ul class="dd-links">
+          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="/" target="_self">Homepage</a></li>
           {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{% if page.url == '/' %}{{ link.url }}{% else %}{{ link.url | replace: '/#', '/?nav=students-v1#' }}{% endif %}" target="_self">{{ link.title }}</a></li>
+            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}" target="_self">{{ link.title }}</a></li>
           {% endfor %}
-          <li class="masthead__menu-item dd-students-link"><a href="/students/?nav=students-v1" target="_self"><span class="dd-en" lang="en">Students</span><span class="dd-zh" lang="zh-CN">毕业生去向</span></a></li>
+          <li class="masthead__menu-item dd-students-link"><a href="/students/" target="_self"><span class="dd-en" lang="en">Students</span><span class="dd-zh" lang="zh-CN">毕业生去向</span></a></li>
         </ul>
-        <ul class="hidden-links hidden"></ul>
+
       </nav>
-      <script>
-        if (window.location.search === '?nav=students-v1') {
-          window.history.replaceState(window.history.state, '', window.location.pathname + window.location.hash);
-        }
-      </script>
       <style>
+#site-nav .dd-links li:first-child{font-weight:700}
+#site-nav .dd-links a{position:relative}
+#site-nav .dd-links a:hover{color:#225e8a;text-decoration:underline;text-underline-offset:.3em}
+#site-nav .dd-links a[aria-current=page]{box-shadow:inset 0 -2px #347da8}
+
 html:not([lang="zh-CN"]) .dd-zh,html[lang="zh-CN"] .dd-en{display:none!important}
 .author__urls li:has(> .fa-envelope){display:flex;align-items:center;gap:.25em;white-space:nowrap;width:max-content;max-width:none}
 .author__urls li>.fa-envelope{flex:0 0 1.25em;text-align:center}
 .author__urls li>.fa-envelope+a{display:inline-flex;align-items:center;white-space:nowrap;padding:0;margin:0;line-height:1.5}
 @media(min-width:925px) and (max-width:1279px){.sidebar .author__urls li:has(> .fa-envelope){font-size:13px}}
 .masthead__menu{display:flex;justify-content:center;align-items:center;gap:.85rem}
-#site-nav{display:block;min-width:0;overflow:visible;max-width:100%;flex:0 1 auto}
-#site-nav .visible-links{margin-inline:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;font-size:clamp(.79rem,1.08vw,.95rem)}
-#site-nav .visible-links li{display:block!important}
+#site-nav{display:block;min-width:0;overflow:visible;max-width:100%}
+#site-nav .dd-links{margin-inline:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;font-size:clamp(.79rem,1.08vw,.95rem)}
+#site-nav .dd-links li{display:block!important}
 #site-nav a[aria-current=page]{font-weight:700;color:#225e8a}
 #site-nav a[aria-current=page]:before{transform:scaleX(1);background:#347da8;height:2px}
 #site-nav .masthead__menu-item--lg{padding-right:0}
-#site-nav .visible-links a{margin-inline:clamp(.28rem,.51vw,.65rem)}
+#site-nav .dd-links a{margin-inline:clamp(.28rem,.51vw,.65rem)}
 #switch-language{flex:none;background:transparent;font:inherit;color:#337ab7;border:0;padding:.35em .4em;cursor:pointer;white-space:nowrap}
 #switch-language:hover{text-decoration:underline}
-@media(max-width:925px){.masthead__menu{gap:.25rem}#site-nav .visible-links{display:flex;flex-wrap:wrap;justify-content:center;font-size:.86em}#site-nav .visible-links a{padding:.22em 0}}
+@media(max-width:925px){.masthead__menu{gap:.25rem}#site-nav .dd-links{display:flex;flex-wrap:wrap;justify-content:center;font-size:.86em}#site-nav .dd-links a{padding:.22em 0}}
 </style>
       {% if page.url == '/' or page.url == '/news/' or page.url == '/students/' %}
       <button type="button" id="switch-language" lang="zh-CN">中文</button>
 
-      <script defer src="{{ '/assets/js/homepage-language.js' | relative_url }}?v=students-v1"></script>
+      <script defer src="{{ '/assets/js/homepage-language.js' | relative_url }}?v=nav2"></script>
       {% endif %}
     </div>
   </div>
