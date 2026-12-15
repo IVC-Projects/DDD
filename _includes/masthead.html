@@ -4,14 +4,19 @@
       <nav id="site-nav" class="greedy-nav">
         <!-- <button><div class="navicon"></div></button> -->
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="/" target="_self">Homepage</a></li>
+          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="/{% unless page.url == '/' %}?nav=students-v1{% endunless %}" target="_self">Homepage</a></li>
           {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}" target="_self">{{ link.title }}</a></li>
+            <li class="masthead__menu-item"><a href="{% if page.url == '/' %}{{ link.url }}{% else %}{{ link.url | replace: '/#', '/?nav=students-v1#' }}{% endif %}" target="_self">{{ link.title }}</a></li>
           {% endfor %}
-          <li class="masthead__menu-item dd-students-link"><a href="/students/" target="_self"><span class="dd-en" lang="en">Graduate Destinations</span><span class="dd-zh" lang="zh-CN">毕业生去向</span></a></li>
+          <li class="masthead__menu-item dd-students-link"><a href="/students/?nav=students-v1" target="_self"><span class="dd-en" lang="en">Students</span><span class="dd-zh" lang="zh-CN">毕业生去向</span></a></li>
         </ul>
         <ul class="hidden-links hidden"></ul>
       </nav>
+      <script>
+        if (window.location.search === '?nav=students-v1') {
+          window.history.replaceState(window.history.state, '', window.location.pathname + window.location.hash);
+        }
+      </script>
       <style>
 html:not([lang="zh-CN"]) .dd-zh,html[lang="zh-CN"] .dd-en{display:none!important}
 .author__urls li:has(> .fa-envelope){display:flex;align-items:center;gap:.25em;white-space:nowrap;width:max-content;max-width:none}
@@ -19,7 +24,7 @@ html:not([lang="zh-CN"]) .dd-zh,html[lang="zh-CN"] .dd-en{display:none!important
 .author__urls li>.fa-envelope+a{display:inline-flex;align-items:center;white-space:nowrap;padding:0;margin:0;line-height:1.5}
 @media(min-width:925px) and (max-width:1279px){.sidebar .author__urls li:has(> .fa-envelope){font-size:13px}}
 .masthead__menu{display:flex;justify-content:center;align-items:center;gap:.85rem}
-#site-nav{display:block;min-width:0;overflow:visible;max-width:100%}
+#site-nav{display:block;min-width:0;overflow:visible;max-width:100%;flex:0 1 auto}
 #site-nav .visible-links{margin-inline:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;font-size:clamp(.79rem,1.08vw,.95rem)}
 #site-nav .visible-links li{display:block!important}
 #site-nav a[aria-current=page]{font-weight:700;color:#225e8a}
@@ -33,7 +38,7 @@ html:not([lang="zh-CN"]) .dd-zh,html[lang="zh-CN"] .dd-en{display:none!important
       {% if page.url == '/' or page.url == '/news/' or page.url == '/students/' %}
       <button type="button" id="switch-language" lang="zh-CN">中文</button>
 
-      <script defer src="{{ '/assets/js/homepage-language.js' | relative_url }}"></script>
+      <script defer src="{{ '/assets/js/homepage-language.js' | relative_url }}?v=students-v1"></script>
       {% endif %}
     </div>
   </div>
