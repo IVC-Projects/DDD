@@ -1,7 +1,7 @@
 (function localizedSite(translations) {
   const button = document.getElementById('switch-language');
   const title = document.title;
-  if(document.getElementById("students")) document.querySelector("#site-nav .visible-links li:last-child a").setAttribute("aria-current","page");
+  if(document.getElementById("students")) document.querySelector("#site-nav .dd-students-link a").setAttribute("aria-current","page");
   const localized = [];
   const key = text => text.trim().replace(/\s+/g,' ').slice(0,30);
   function register(node) {
