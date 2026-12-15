@@ -1,6 +1,7 @@
 (function localizedSite(translations) {
   const button = document.getElementById('switch-language');
   const title = document.title;
+  if(document.getElementById("students")) document.querySelector("#site-nav .visible-links li:last-child a").setAttribute("aria-current","page");
   const localized = [];
   const key = text => text.trim().replace(/\s+/g,' ').slice(0,30);
   function register(node) {
@@ -22,7 +23,7 @@
   if (papers) { papers.lang = 'en'; papers.translate = false; }
   function apply(zh) {
     document.documentElement.lang = zh ? 'zh-CN' : 'en';
-    document.title = zh ? (archive ? '全部动态 · 丁丹丹' : '丁丹丹的个人主页') : title;
+    document.title = zh ? (document.getElementById('students') ? '毕业生去向 · 丁丹丹' : archive ? '全部动态 · 丁丹丹' : '丁丹丹的个人主页') : title;
     localized.forEach(set => set(zh));
     button.textContent = zh ? 'English' : '中文';
     button.lang = zh ? 'en' : 'zh-CN';
